@@ -1,0 +1,29 @@
+.thumbnail-gallery {
+  width: 80%;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  background: #222;
+  border-top: 2px solid #444;
+  padding: 10px;
+  overflow-x: auto;
+}
+
+.thumbnail {
+  width: 100px;
+  height: 60px;
+  margin: 0 5px;
+  border: 2px solid transparent;
+  border-radius: 4px;
+  cursor: pointer;
+  object-fit: cover;
+  transition: 0.3s;
+}
+
+.thumbnail:hover {
+  border-color: #888;
+}
+
+.thumbnail.active {
+  border-color: #00bcd4;
+}
